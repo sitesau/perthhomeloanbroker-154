@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1071,
+  "structure": "umbrella",
+  "slug": "perthhomeloanbroker-154",
+  "project": "finance-broker-perth-budget-tips-39609a9c695cfb4b7a73e69cf63be5",
+  "parent_t1_ref": "perthhomeloanbroker-013",
+  "node_role": "buffer",
+  "money_target": "perthhomeloanbroker.com.au",
+  "primary_kw": "finance broker perth budget tips",
+  "intended_url": "http://finance-broker-perth-budget-tips-39609a9c695cfb4b7a73e69cf63be5.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "eaa9ccfcf9424ec6",
+  "links": [
+    {
+      "target_url": "https://cloudsites-hub.pages.dev/sites-01/finance-broker-perth-013/",
+      "anchor": "this finance broker perth resource",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
